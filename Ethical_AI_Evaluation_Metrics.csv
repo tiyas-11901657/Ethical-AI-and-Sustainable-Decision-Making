@@ -1,0 +1,6 @@
+Model/System,Energy Efficiency (kWh/task),Fairness Index,Carbon Footprint (kg CO₂),Ethical Alignment,Stakeholder Satisfaction (1–5),Transparency,Inclusive Design
+GreenAI-1,0.8,0.95,2.1,High,4.5,High,High
+EcoBot-X,1.2,0.78,3.6,Medium,3.8,Medium,Medium
+FairSense,1.0,0.98,2.9,High,4.7,High,High
+OptiAI,0.6,0.6,4.0,Low,2.9,Low,Low
+EquiSustain,0.9,0.92,2.3,High,4.2,Medium,High
